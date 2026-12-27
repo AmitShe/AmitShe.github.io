@@ -10,6 +10,7 @@
 
 ## מה נמצא באתר
 
+- [איי החשבון](https://amitshe.github.io/shon-islands/) — ארבעה איים עם 12 פעילויות חשבון מגן חובה עד כיתה ג׳, הנחיות קוליות בעברית ורמזים. [קוד מקור](https://github.com/AmitShe/shon-islands).
 - [Midnight Protocol · פרוטוקול חצות](https://amitshe.github.io/midnight-protocol/) — משחק הישרדות ואקשן בתלת־ממד: שלוש דקות על גג בעיר ניאון, שדרוגים אקראיים ורובוטים עם בעיות בגישה. מתאים למחשב ולשליטת מגע. [קוד מקור](https://github.com/AmitShe/midnight-protocol).
 - [מאפיית הכפל](https://amitshe.github.io/multiplication-bakery/) — תרגול כפל וחילוק לפי לוח הכפל עד 10×10 עם מגשי עוגיות. [קוד מקור](https://github.com/AmitShe/multiplication-bakery).
 - [מוסך הזיכרון](https://amitshe.github.io/memory-garage/) — משחק קלפים עם כלי רכב וזוג נוסף בכל שלב. [קוד מקור](https://github.com/AmitShe/memory-garage).
