@@ -29,6 +29,7 @@
       <div class="project-toolbar" hidden>
         <div class="project-filters" role="group" aria-label="סוג משחק">
           <button type="button" data-filter="all" aria-pressed="true">הכול</button>
+          <button type="button" data-filter="puzzle" aria-pressed="false">חשיבה</button>
           <button type="button" data-filter="math" aria-pressed="false">חשבון</button>
           <button type="button" data-filter="memory" aria-pressed="false">זיכרון</button>
           <button type="button" data-filter="precision" aria-pressed="false">דיוק</button>
@@ -40,6 +41,19 @@
       </div>
 
       <div class="project-grid">
+        <article class="project-card" data-category="puzzle">
+          <a href="https://amitshe.github.io/moko/" aria-label="לשחק ב־MOKO, שיקוי היער" aria-describedby="moko-description">
+            <div class="project-image">
+              <img src="assets/moko.jpg" alt="מוקו, פנדה אדומה בכובע קוסמים, מניף שיקוי ורוד וזוהר ביער" width="1000" height="625">
+              <span class="play-icon" aria-hidden="true"></span>
+            </div>
+            <div class="project-content">
+              <h2><bdi lang="en">MOKO</bdi> · שיקוי היער</h2>
+              <p id="moko-description">מחברים זוגות ורוקחים שיקוי בכמה שפחות מהלכים. 150 חידות ואתגר יומי.</p>
+            </div>
+          </a>
+        </article>
+
         <article class="project-card" data-category="action">
           <a href="https://amitshe.github.io/kitsu/" aria-label="לשחק ב־KITSU, אגם המראות" aria-describedby="kitsu-description">
             <div class="project-image">
