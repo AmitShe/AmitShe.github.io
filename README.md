@@ -10,6 +10,7 @@
 
 ## מה נמצא באתר
 
+- [Amy’s English · האנגלית של איימי](https://amitshe.github.io/amys-english/) — מתרגלים אנגלית ב־18 טיסות קצרות, מקשיבים, מרכיבים משפטים ומקשטים אי במדבקות. [קוד מקור](https://github.com/AmitShe/amys-english).
 - [MOKO · שיקוי היער](https://amitshe.github.io/moko/) — מחברים שני מרכיבים זהים ואוספים לשיקוי גם את כל מה שביניהם. 150 חידות קצרות ואתגר יומי. [קוד מקור](https://github.com/AmitShe/moko).
 - [KITSU · אגם המראות](https://amitshe.github.io/kitsu/) — שלוש דקות על פני אגם קסום, עם שליטת אצבע אחת, להבות זהב, קוצים וכוח שועל. [קוד מקור](https://github.com/AmitShe/kitsu).
 
