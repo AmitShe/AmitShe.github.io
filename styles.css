@@ -84,12 +84,32 @@ img { display: block; }
 .projects-section h1 span { color: var(--violet); }
 
 .project-toolbar:not([hidden]) {
+  display: grid;
+  gap: 20px;
+  margin-block-end: clamp(18px, 2.6vw, 25px);
+}
+
+.filter-level {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.filter-level legend {
+  padding: 0;
+  margin-bottom: 9px;
+  color: var(--muted-ink);
+  font-size: .9rem;
+  font-weight: 650;
+}
+
+.category-filter-row {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 9px 16px;
-  margin-block-end: clamp(15px, 2.6vw, 25px);
 }
 
 .project-filters {
@@ -97,8 +117,6 @@ img { display: block; }
   flex-wrap: wrap;
   gap: clamp(5px, 1.1vw, 10px);
 }
-
-.project-filters[data-filter-group="player"] { flex-basis: 100%; }
 
 .project-filters button {
   min-height: 44px;
@@ -119,6 +137,23 @@ img { display: block; }
   border-color: var(--violet);
   color: #fff;
   background: var(--violet);
+}
+
+.player-filters {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 4px;
+  width: min(100%, 420px);
+  padding: 4px;
+  border-radius: 14px;
+  background: #e9e3d9;
+}
+
+.player-filters button {
+  padding-inline: 8px;
+  border-color: transparent;
+  border-radius: 10px;
+  background: transparent;
 }
 
 .project-count {
