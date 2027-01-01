@@ -13,7 +13,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png?v=2">
   <link rel="manifest" href="manifest.json?v=2">
   <link rel="preload" href="assets/rubik-hebrew.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
   <div class="page">
@@ -27,7 +27,13 @@
     <main class="projects-section" id="projects" aria-labelledby="projects-title">
       <h1 id="projects-title">מה משחקים <span>היום?</span></h1>
       <div class="project-toolbar" hidden>
-        <div class="project-filters" role="group" aria-label="סוג משחק">
+        <div class="project-filters" data-filter-group="player" role="group" aria-label="למי המשחקים">
+          <button type="button" data-filter="all" aria-pressed="true">כולם</button>
+          <button type="button" data-filter="shon" aria-pressed="false">של שון</button>
+          <button type="button" data-filter="amy" aria-pressed="false">של אמי</button>
+          <button type="button" data-filter="amit" aria-pressed="false">של עמית</button>
+        </div>
+        <div class="project-filters" data-filter-group="category" role="group" aria-label="סוג משחק">
           <button type="button" data-filter="all" aria-pressed="true">הכול</button>
           <button type="button" data-filter="puzzle" aria-pressed="false">חשיבה</button>
           <button type="button" data-filter="math" aria-pressed="false">חשבון</button>
@@ -41,7 +47,7 @@
       </div>
 
       <div class="project-grid">
-        <article class="project-card" data-category="learning">
+        <article class="project-card" data-category="learning" data-player="amy">
           <a href="https://amitshe.github.io/amys-english/" aria-label="לשחק ב־Amy’s English, האנגלית של איימי" aria-describedby="amys-english-description">
             <div class="project-image">
               <img src="assets/amys-english.jpg" alt="חתולה עם משקפי טיסה במטוס ורוד מעל אי טרופי" width="1000" height="625">
@@ -54,7 +60,7 @@
           </a>
         </article>
 
-        <article class="project-card" data-category="puzzle">
+        <article class="project-card" data-category="puzzle" data-player="amit">
           <a href="https://amitshe.github.io/moko/" aria-label="לשחק ב־MOKO, שיקוי היער" aria-describedby="moko-description">
             <div class="project-image">
               <img src="assets/moko.jpg" alt="מוקו, פנדה אדומה בכובע קוסמים, מניף שיקוי ורוד וזוהר ביער" width="1000" height="625">
@@ -67,7 +73,7 @@
           </a>
         </article>
 
-        <article class="project-card" data-category="action">
+        <article class="project-card" data-category="action" data-player="amit">
           <a href="https://amitshe.github.io/kitsu/" aria-label="לשחק ב־KITSU, אגם המראות" aria-describedby="kitsu-description">
             <div class="project-image">
               <img src="assets/kitsu.jpg" alt="קיטסו, שועל לבן בצעיף אדום, מזנק מעל אגם קסום">
@@ -80,7 +86,7 @@
           </a>
         </article>
 
-        <article class="project-card" data-category="math">
+        <article class="project-card" data-category="math" data-player="shon">
           <a href="https://amitshe.github.io/shon-islands/" aria-label="לשחק באיי החשבון" aria-describedby="islands-description">
             <div class="project-image">
               <img src="assets/shon-islands.jpg?v=4" alt="שועל בסירת מפרש בין שני איים צבעוניים">
@@ -93,7 +99,7 @@
           </a>
         </article>
 
-        <article class="project-card" data-category="action">
+        <article class="project-card" data-category="action" data-player="amit">
           <a href="https://amitshe.github.io/midnight-protocol/" aria-label="לשחק בפרוטוקול חצות" aria-describedby="midnight-description">
             <div class="project-image">
               <img src="assets/midnight-protocol.jpg" alt="לוחם עם משקף ניאון מול צבא רובוטים על גג בעיר לילית">
@@ -106,7 +112,7 @@
           </a>
         </article>
 
-        <article class="project-card" data-category="learning">
+        <article class="project-card" data-category="learning" data-player="amit">
           <a href="https://amitshe.github.io/fto-quest/" aria-label="ללמוד FTO עם FTO Quest" aria-describedby="fto-description">
             <div class="project-image">
               <img src="https://amitshe.github.io/fto-quest/icon-512.png" alt="אייקון קוביית FTO צבעונית" loading="lazy">
@@ -119,7 +125,7 @@
           </a>
         </article>
 
-        <article class="project-card" data-category="math">
+        <article class="project-card" data-category="math" data-player="amy">
           <a href="https://amitshe.github.io/multiplication-bakery/" aria-label="לשחק במאפיית הכפל" aria-describedby="bakery-description">
             <div class="project-image">
               <img src="assets/multiplication-bakery.jpg" alt="שני ארנבים אופים עוגיות כוכב במאפייה">
@@ -132,7 +138,7 @@
           </a>
         </article>
 
-        <article class="project-card" data-category="memory">
+        <article class="project-card" data-category="memory" data-player="shon">
           <a href="https://amitshe.github.io/memory-garage/" aria-label="לשחק במוסך הזיכרון" aria-describedby="garage-description">
             <div class="project-image">
               <img src="assets/memory-garage.jpg" alt="מטוס, מנוף וכלי רכב צבעוניים בסגנון צעצועים">
@@ -145,7 +151,7 @@
           </a>
         </article>
 
-        <article class="project-card" data-category="precision">
+        <article class="project-card" data-category="precision" data-player="shon">
           <a href="https://amitshe.github.io/cloud-kick/" aria-label="לשחק בכדור בעננים" aria-describedby="cloud-description">
             <div class="project-image">
               <img src="assets/cloud-kick.jpg?v=2" alt="ספיידרמן, מטוס ומנוף מעל מגרש כדורגל בעננים" loading="lazy">
@@ -158,7 +164,7 @@
           </a>
         </article>
 
-        <article class="project-card sea-card" data-category="precision">
+        <article class="project-card sea-card" data-category="precision" data-player="amit">
           <a href="https://amitshe.github.io/tidelight/" aria-label="לשחק ב־Tidelight" aria-describedby="tide-description">
             <div class="project-image">
               <img src="assets/tidelight.jpg" alt="מגדלור מאיר ים חשוך" loading="lazy">
@@ -171,7 +177,7 @@
           </a>
         </article>
 
-        <article class="project-card party-card" data-category="music">
+        <article class="project-card party-card" data-category="music" data-player="amy">
           <a href="https://amitshe.github.io/pajama-disco/" aria-label="לשחק בדיסקו פיג׳מות" aria-describedby="disco-description">
             <div class="project-image">
               <img src="assets/pajama-disco.jpg" alt="ארבע בובות פרווה על רחבת ריקודים" loading="lazy">
@@ -184,6 +190,7 @@
           </a>
         </article>
       </div>
+      <p class="project-empty" hidden>אין משחקים שמתאימים לסינון שבחרת.</p>
     </main>
 
     <footer class="site-footer">
@@ -195,25 +202,31 @@
     const filters = toolbar.querySelectorAll("[data-filter]");
     const cards = document.querySelectorAll(".project-card");
     const count = toolbar.querySelector(".project-count");
+    const emptyState = document.querySelector(".project-empty");
 
-    function showCategory(activeFilter) {
-      const category = activeFilter.dataset.filter;
+    function showGames(activeFilter) {
+      const group = activeFilter.closest(".project-filters");
+      for (const filter of group.querySelectorAll("[data-filter]")) {
+        filter.setAttribute("aria-pressed", String(filter === activeFilter));
+      }
+      const category = toolbar.querySelector('[data-filter-group="category"] [aria-pressed="true"]').dataset.filter;
+      const player = toolbar.querySelector('[data-filter-group="player"] [aria-pressed="true"]').dataset.filter;
       let visibleCount = 0;
       for (const card of cards) {
-        const matches = category === "all" || card.dataset.category === category;
+        const matchesCategory = category === "all" || card.dataset.category === category;
+        const matchesPlayer = player === "all" || card.dataset.player === player;
+        const matches = matchesCategory && matchesPlayer;
         card.hidden = !matches;
         if (matches) visibleCount++;
       }
-      for (const filter of filters) {
-        filter.setAttribute("aria-pressed", String(filter === activeFilter));
-      }
       count.textContent = visibleCount === 1 ? "משחק אחד" : `${visibleCount} משחקים`;
+      emptyState.hidden = visibleCount !== 0;
     }
 
     for (const filter of filters) {
-      filter.addEventListener("click", () => showCategory(filter));
+      filter.addEventListener("click", () => showGames(filter));
     }
-    showCategory(filters[0]);
+    showGames(filters[0]);
     toolbar.hidden = false;
   </script>
 </body>

@@ -98,6 +98,8 @@ img { display: block; }
   gap: clamp(5px, 1.1vw, 10px);
 }
 
+.project-filters[data-filter-group="player"] { flex-basis: 100%; }
+
 .project-filters button {
   min-height: 44px;
   padding-inline: clamp(10px, 2vw, 19px);
@@ -126,6 +128,8 @@ img { display: block; }
   font-weight: 500;
   white-space: nowrap;
 }
+
+.project-empty { color: var(--muted-ink); }
 
 .project-grid {
   display: grid;
